@@ -1,0 +1,12 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/capibara-crypto/la-tienda-de-capibara-actualizaciones/main/La-Tienda-de-Capibara-1.0.0.apk",
+  "sha256": "605b1173f8600789387a205bc8bf9221a5ca9e2edfd837c8f2867bd2e9403fb2",
+  "novedades": {
+    "agregado": ["Primera versión de La tienda de Capibara: tienda y mercado del barrio, clientes con nombre y pedidos especiales, negociación, mejoras, decoraciones, reputación con estrellas, logros, eventos solo buenos, temporadas, vecinos, casita con Spayk, cocina, jardín y modo en línea con código, chat y notas de voz."],
+    "corregido": [],
+    "quitado": [],
+    "cambiado": []
+  }
+}
